@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    background-color: #f2ebeb84; 
+    font-family: Arial, sans-serif;
+}
+
+form {
+    background-color: rgba(232, 223, 223, 0.947);  
+    padding: 25px;
+    width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgb(222, 42, 10);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+}
+span{
+    width: 4;
+    display: inline-block;
+}
+button{
+    padding: 8px;
+}
